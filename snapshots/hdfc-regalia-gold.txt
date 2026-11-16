@@ -14,9 +14,9 @@ Click here to view the changes in HDFC Bank Regalia Gold Credit Card effective 1
 <span class="quicktitle">What's in store for you</span></p>
 <ul>
 <li><a href="#features" target="_self" title="Card Benefits &amp; Features">Card Benefits &amp; Features<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
-<li><a class="manualRedirect" title="Eligibility Criteria" href="#eligibility" target="_self">Eligibility Criteria<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
-<li><a title="Documents Required to Apply" href="#documents" target="_self">Documents Required to Apply<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
-<li><a href="#d" title="Application Process">Application Process<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
+<li><a class="manualRedirect" title="Eligibility Criteria" href="#e" target="_self">Eligibility Criteria<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
+<li><a title="Documents Required to Apply" href="#e" target="_self">Documents Required to Apply<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
+<li><a href="#e" title="Application Process">Application Process<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
 <li><a title="Card Management &amp; Controls" href="#ccc">Card Management &amp; Controls<span class="viewarrow-icon icon-arrow-right-bold"></span></a></li>
 </ul>
 ">
@@ -157,6 +157,14 @@ Emergency overseas hospitalization: up to Rs. 15 lakhs (USD 18,750)
 Credit Liability cover: Up to Rs. 9 Lakhs
 Click here to update your nominee details.
 Click here for claim procedure and policy details.
+View More
+Global Value Program
+Global Value Program (GVP) provides rewards and benefits on foreign currency transactions (Non‑INR).
+Welcome Benefit - 500 Bonus Reward Points on 1st International transaction. This feature is available once in the first year. The same would not be given upon Renewal.
+Cashback Benefit - 1% Cashback on all International transactions (upto Rs. 1,000/- per statement cycle)
+Milestone Benefit - Get a ₹2,000/-worth MakeMyTrip, Cleartrip/ Yatra/ EaseMyTrip when you complete ₹1,50,000/- of international spends within one year of activating the program.
+Registration / Annual Fee : Rs. 199 + GST
+Click here to know more
 View More
 <span class="card-subtitle">Wondering if you are eligible?</span></h2>
 ">

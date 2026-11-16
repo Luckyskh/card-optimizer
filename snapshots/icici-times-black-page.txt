@@ -7,6 +7,7 @@ Mr.
 Ms.
 Dr.
 Mrs.
+Col.
 Registered Email ID*
 Registered Mobile Number*
 Card Type*
@@ -37,6 +38,7 @@ Mr.
 Ms.
 Dr.
 Mrs.
+Col.
 Date of Birth of Nominee*
 Relationship with primary card holder*
 Name of Guardian (In case of minor)
@@ -253,10 +255,10 @@ stars
 ICICI Credit Cards are surely one of the best cards out there with an unbeatable reward system. The best part, the quick services they provide.
 Apply now
 close exit intent modal
-Feedback pop 1
-One
-May be later
-CTA
+We value your feedback!
+Thank you for using our Website. Please share your valuable feedback on your website experience.
+MAYBE LATER
+GIVE FEEDBACK
 Close Modal
 Want us to call you back?
 Give us a few details for us to help you!

@@ -7,14 +7,15 @@ Mr.
 Ms.
 Dr.
 Mrs.
+Col.
 Registered Email ID*
 Registered Mobile Number*
 Card Type*
 Select Card Type
 ICICI Bank Diamant Credit Card
 ICICI Bank Emerald Private Metal Credit Card
-ICICI Bank Emeralde Credit Card
 Times Black ICICI Bank Credit Card
+ICICI Bank Emeralde Credit Card
 ICICI Bank Sapphiro Credit Card
 ICICI Bank Rubyx Credit Card
 ICICI Bank Parakram Select Credit Card
@@ -28,7 +29,6 @@ ICICI Bank Gold Business Card
 ICICI Bank Business Platinum Card
 ICICI Bank Business Blue Advantage Card
 ICICI Bank Business Black Advantage Credit Card
-ICICI Bank Business Micro Credit Card
 I, (primary card holder) nominate the following person (details provided hereunder) to whom, in the event of my death under the circumstances as covered in the T&C of the complimentary insurance policy on my ICICI Bank Credit Card, the insurance claim amount payable may be handed over.
 Note- Only one nominee details to be provided.
 Enter Nominee Detail
@@ -38,6 +38,7 @@ Mr.
 Ms.
 Dr.
 Mrs.
+Col.
 Date of Birth of Nominee*
 Relationship with primary card holder*
 Name of Guardian (In case of minor)
@@ -55,7 +56,7 @@ BookMyShow Offer
 Know More
 APPLY
 SAVE
-29,242 PEOPLE ARE INTERESTED
+26,354 PEOPLE ARE INTERESTED
 Best For
 Luxurious lifestyle
 Unlimited access to airport lounges
@@ -69,11 +70,11 @@ Get Unlimited complimentary International airport lounge access for the Primary 
 Quarterly
 Get Unlimited complimentary Domestic airport lounge access for the Primary Cardholders. For lounge list, Click here
 Monthly
-Get 4 complimentary Golf rounds/lessons per month for primary cardholders. Earn 1 round for eligible spend of ₹50,000 in the preceding calendar month. For list of Golf Courses, Click here
+Get 4 Golf rounds/lessons per month for primary cardholders. Earn 1 round for eligible spend of ₹50,000 in the preceding calendar month. For list of Golf Courses, Click here
 Monthly
 Buy One Get One on BookMyShow up to ₹750 off four times a month, on eligible spendings of ₹25,000 or more in the preceding spends quarter
 Birthday Benefit
-Shopping voucher from TATA CLiQ worth ₹5,000 (American Express Cardholders)
+Shopping voucher from TATA CLiQ worth ₹5,000 American Express Cardholders
 Birthday Benefit
 Voucher from PostCard Hotels worth ₹5,000 for Mastercard Cardholders
 Twice every year
@@ -271,6 +272,63 @@ stars
 The ICICI Bank Platinum Credit Card is a true gem. The lifestyle benefits, including complimentary airport lounge access and travel vouchers.
 Apply now
 close exit intent modal
+We value your feedback!
+Thank you for using our Website. Please share your valuable feedback on your website experience.
+MAYBE LATER
+GIVE FEEDBACK
+Close Modal
+Want us to call you back?
+Give us a few details for us to help you!
+Are you an NRI?*
+First Name*
+Last Name*
+Country*
+Select your Country
+close dropdown
+Select your Country
+Algeria
+Andorra
+Afghanistan
+Antigua and Barbuda
+Anguilla
+Albania
+Netherlands Antilles
+Angola
+Argentina
+Aruba
+American Samoa
+Austria
+Australia
+Azerbaijan
+{{! }}
+Confirm
+Mobile Number*
++
+{{! Top wrapper is for storybook. Don't use in the component }}
+Email*
+Product*
+Select a Product
+close dropdown
+Select Product
+NRI Home Loan
+NRI Investment Loan
+NRI Property Purchase Loan
+NRI Land Loan
+NRI Investment Home Loan
+NRI Commercial Property Loan
+Confirm
+Mobile Number*
+Email ID*
+Product Type
+Credit Card
+Confirm
+Pincode*
+I agree that by clicking on ‘Submit’, I authorize ICICI Bank and its representatives to contact me using Telephone, WhatsApp, E-mail, Short Messaging Service (SMS) with respect to products/facilities hereby applied for.
+Enter OTP
+GET OTP
+RESEND OTP in 1:00
+Submit
+Close Modal
 close disclaimer modal
 Disclaimer
 STAY ON THIS SITE
