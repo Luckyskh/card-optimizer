@@ -1685,9 +1685,9 @@ under FEMA, 1999’ (FED Master Direction No.4/2015-16
 dated January 01, 2016 and updated as on January 04, 2021).
 You can visit the below link to know more on compounding.
 https://m.rbi.org.in/SCRIPTs/FAQView.aspx?Id=80
-10.In case of any credit into the card account other than customer
-initiated payments/ merchant refunds, such credits shall not be
-considered to adjust the Minimum Amount Due. Hence,
+10. In case of any credit into the card account other than
+customer-initiated payments/ merchant refunds, such credits shall
+not be considered to adjust the Minimum Amount Due. Hence,
 customers are requested not to reduce such credits while making
 payment if they intend to make payment greater than or equal to
 the Minimum Amount Due. Such credits include cashback,
@@ -1697,6 +1697,17 @@ subsequent months dues. Failure to pay the Minimum Amount
 Due in such cases, may result in levy of fees & charges.
 11. Payment through NACH mandate: The NACH mandate will
 be executed 1 day prior to the payment due date
+In compliance of the RBI circular on Harmonization of Turn
+Around Time (TAT) and customer compensation for failed
+transactions using authorized payment systems dated 20th
+September 2019, in case Axis Bank does not reverse the money
+debited due to a failed transaction within a prescribed timeline in
+applicable cases, then compensation shall be paid to the
+customer as per provisions of the above circular as guided in
+Bank’s Customer Compensation policy I Axis Bank, basis any
+such confirmation/information received from card networks on
+failed transactions.
+Axis Bank|Public
 G) Termination / Surrender / Revocation of Card
 Membership
 The Cardholder may, at any time, choose to terminate / surrender
@@ -1704,7 +1715,6 @@ the Card Account with or without giving any prior notice. For
 avoiding misuse, it is advised to cut the Credit Card into four
 pieces ensuring that the hologram and magnetic strip are
 destroyed permanently. The Cardholder may terminate the Card
-Axis Bank|Public
 membership at any time by writing to the customer service e-mail
 id by indicating the complete Card Number or by calling Customer
 Care (Refer Section “Contact Channels”). The termination shall
@@ -1736,11 +1746,11 @@ cases, Bank will intimate the customer and if no reply is received
 within the timelines provided in the intimation, Bank will close the
 card account (including addon cards, if any) subject to payment of
 all dues by the Cardholder.
+Axis Bank|Public
 In case a cardholder has negative EDGE REWARD Points/Miles
 balance, the equivalent value of such negative reward points/miles
 may be converted to statement debit as per bank’s discretion and
 is required to be paid by the cardholder along with any other dues.
-Axis Bank|Public
 Termination will be effective after payment of all amounts
 outstanding on the card account. No annual, joining or renewal
 fees shall be refunded on a pro-rata basis.
@@ -1770,11 +1780,11 @@ The card cancellation will also lead to the foreclosure of EMI/Instant
 Loans availed by the card holder and applicable Foreclosure
 charges with GST will get levied
 H) Loss / Theft / Misuse of Cards
+Axis Bank|Public
 You must notify the Bank immediately on phone if the Card is
 lost, stolen, if someone else knows your PIN or other security
 information or if it being used without your permission. (Refer
 Section “Contact Channels”).
-Axis Bank|Public
 Customers can block and replace their credit cards through
 multiple channels, including the Axis Bank support page, Axis
 Aha!, Axis Mobile app, Internet Banking, SMS, and Phone
@@ -1783,9 +1793,9 @@ credit cards, customer can visit:
 https://application.axis.bank.in/webforms/axis-support/sub-
 issues/Cards-Credit-BlockReplaceCreditCard-1.aspx
 The lost card option is provided as option – 0 on the following
-numbers: 1800 209 5577 (Toll-Free) and 1800 103 5577 (Toll-
-Free). Domestic customers calling the bank from outside of India
-can call us on 022 6798 7700.
+numbers: 1800 4030 and 1800 8911 (Both Toll-Free). Domestic
+customers calling the bank from outside of India can call us on
+022 6798 7700.
 A Police Complaint / First Information Report (FIR) must be
 lodged immediately with the nearest police station, a copy of
 which must be submitted to the Bank. In case of misuse, the
@@ -1804,10 +1814,10 @@ should not be kept in any form, place or manner that may
 facilitate its use by a third party. The PIN should not be disclosed
 to any third party, either to staff of the Bank or to Merchant
 Establishments, under any circumstance or by any means,
+Axis Bank|Public
 whether voluntary or otherwise. The Bank shall exercise care
 while issuing the Cardholder’s PIN except to the Cardholder.
 Insurance Cover for Cardholders
-Axis Bank|Public
 The Insurance covers mentioned below will be applicable
 depending on the card variant type. Please go through the
 welcome booklet for applicable insurance covers.
@@ -1840,11 +1850,11 @@ make, model name and/or number). Cover will be applicable
 only for amazon, Flipkart or reputed Online Purchase Site for
 any item with an original purchase price above INR 2500. The
 lower price must be on the same e-commerce company, the
+Axis Bank|Public
 printed advertisement must be published within 3 days of the
 purchase and claim intimation must be within 7 days of printed
 advertisement. (Contact the Bank for items covered under this
 feature)
-Axis Bank|Public
 Credit Shield: Covers outstanding up to a specific amount on
 the Card in the event of an accidental death.
 Delay in Check - in Baggage: Reimburses cost of necessary
@@ -1877,12 +1887,12 @@ section.
 Insurance benefits, wherever applicable on the credit card
 variant, shall be available only during the validity period of the
 respective Group Insurance Policy arranged by Axis Bank with
+Axis Bank|Public
 its empanelled insurance partner. The benefits become effective
 from the applicable policy commencement date or card
 activation whichever is later and remain subject to the terms,
 conditions, exclusions, eligibility criteria, and validity period of
 the respective insurance policy. For complete details of the
-Axis Bank|Public
 insurance program, including coverage, eligibility, exclusions,
 claim process, required documentation, and applicable terms
 and conditions, please visit https://www.axis.bank.in/ccins
@@ -1913,12 +1923,12 @@ mentioned in the credit card Statement.
 5) In the event that the Cardholder commits an instance of default,
 the Bank at its sole discretion, will be entitled to:
 a. Withdraw all credit card facilities to the Cardholder.
+Axis Bank|Public
 b. Ask the Cardholder to immediately pay all outstanding
 balance on his Card.
 c. Exercise the Bank’s right to lien and set - off the amount
 outstanding against any monies / deposits / accounts
 maintained in the Cardholder name with the Bank.
-Axis Bank|Public
 6) In the case of a default, the Bank can forward the default report
 to the Credit Information Bureaus or to such other agencies as
 approved by law. The time period between the Payment Due
@@ -1949,8 +1959,8 @@ be entitled to recover the total outstanding from monies / deposits
 balance, the card will not get updated to CICs as 'Closed'. Only
 those credit cards which are closed with Nil balance will be
 reported to CICs as 'Closed'
-L) Disclosure
 Axis Bank|Public
+L) Disclosure
 The sanctioned amount for an OTL (Over-the-Limit) loan will be
 reported to the credit bureau as a separate credit facility. In case
 of non-payment of Minimum Amount Due (MAD), the overdue
@@ -1987,12 +1997,12 @@ from time to time. Accordingly, the consent from Add - on
 Cardholder(s) to disclose information to such credit Bureaus.
 Such entities may further make available processed information
 or data or products thereof to banks / financial institutions and
+Axis Bank|Public
 other credit grantors Credit Bureaus include Credit Bureaus,
 Credit Reference Agencies, Credit Information Companies or
 any other entity formed and authorised by RBI for the purpose
 of collecting, collating and disseminating credit information
 pertaining to borrowers.
-Axis Bank|Public
 If the Cardholder does not wish to receive any direct marketing
 or tele calling / telesales calls from Axis Bank / its associates /
 subsidiaries / agents, the Cardholder may opt out by registering
@@ -2019,7 +2029,7 @@ SpiceJet and Shoppers Stop.
 Axis Bank offers credit cards with variety of features and
 benefits. For provision of the same, Axis Bank employs various
 service providers on contractual basis to provide product
-features/benefits/other value added services to Cardholder in
+features/benefits/other value-added services to Cardholder in
 terms of vouchers /discounts /cashbacks /memberships
 /insurance options like card protections plans, credit shield,
 health plans etc. Cardholders has expressly consented to and
@@ -2028,12 +2038,12 @@ and disclose Cardholder’s personal data including personal
 information and sensitive personal information (“Personal Data”)
 with the authorized service providers of Axis Bank, for the
 purpose of enrolment, card feature fulfilment, marketing,
+Axis Bank|Public
 promotional activities, and benefit redemption. The Cardholder
 understands and agrees that such consent shall hold valid for all
 applicable Credit Cards like Axis Bank Neo Credit Card, Axis
 Bank My Zone Credit Card, Indian Oil Axis Bank Credit Card,
 Axis Bank Rewards Credit Card, Axis Bank Atlas Credit Card,
-Axis Bank|Public
 Axis Bank Select Credit Card, Axis Bank Privilege Credit Card,
 Axis Bank Infinite Reserve Credit Card, Axis Bank Magnus
 Credit Card, Axis Bank Pride Credit Cards, Axis Bank
@@ -2068,12 +2078,12 @@ inconvenience.
 iv. Axis Bank reserves the right to modify these terms and
 conditions. Any changes will be communicated to the
 Cardholder through appropriate channels.
+Axis Bank|Public
 For approved applications, the credit cards are generally
 delivered within 3 to 15 working days, depending on the delivery
 location and service network coverage.
 The card holder acknowledges that they have provided a mobile
 number registered in their name in the Credit Card application.
-Axis Bank|Public
 If it is found later that the mobile number provided during the
 credit card application is not registered in the card holder’s
 name, they shall be liable and responsible for any activity /
@@ -2104,10 +2114,10 @@ tickets, banned or proscribed magazines, participation in
 sweepstakes, payment for call back services, and / or such
 items / activities for which no drawl of foreign exchange is
 permitted.
+Axis Bank|Public
 O) FEMA (Foreign Exchange Management Act)
 i) Usage of the Card for transacting outside India must be made
 in accordance with applicable law, including the Exchange
-Axis Bank|Public
 Control Regulations of the RBI and the Foreign Exchange
 Management Act, 1999, and in the event of any failure to do so,
 you may be liable for penal action.
@@ -2134,13 +2144,13 @@ the customer.
 seven (7) working days, the customers’ liability shall be determined
 as per the Banks’ Board approved policy which is available in Banks
 website.
+Axis Bank|Public
 4) All records of your instructions and such other details (including
 but not limited to payments made or received) maintained by the
 Bank, in electronic or documentary form pursuant to the Terms and
 Conditions herein, shall as against you, be deemed to be
 conclusive evidence of such instructions and such other details.
 5) In case of any dispute relating to the time of reporting and/or
-Axis Bank|Public
 Transaction/s made on the account or any other matter in relation
 to the said account, the Bank shall reserve the right to ascertain the
 time and / or the authenticity of the disputed Transaction and your
@@ -2169,11 +2179,11 @@ branches.
 3) The Bank has the right to remove lien from the Fixed Deposit
 linked to secured credit card on the basis of customer’s eligibility at
 its sole discretion.
+Axis Bank|Public
 R) Classification as Special Mention Account (SMA) and Non-
 Performing Asset (NPA)
 On accordance with the provisions of the Regulatory Guidelines the
 lenders are required to recognize incipient stress in borrower
-Axis Bank|Public
 accounts, immediately on default, by classifying them as special
 mention accounts (SMA). The classification of borrower accounts
 as SMA as well as NPA shall be done as part of day-end process
@@ -2201,12 +2211,12 @@ Borrower/Card Holder, with the Bank, also shall be classified as
 NPA and it shall entitle the Bank to recall all such loans/ credit card
 /facilities availed from the Bank, irrespective of regular payment in
 such accounts.
+Axis Bank|Public
 S) Most Important Terms and Conditions in Regional
 Languages
 Please visit https://www.axis.bank.in/important-links/credit-
 card/terms-and-conditions for information on Most Important Terms
 and Conditions in regional languages, Options available are 1)
-Axis Bank|Public
 Marathi 2) Hindi 3) Bengali 4) Gujarati 5) Malayalam 6) Tamil 7)
 Telugu 8) Kannada
 The Card holder hereby agrees and acknowledges that the Most
@@ -2234,10 +2244,10 @@ conditions-for-axis-bank-credit-cards-gujarati.pdf
 Malayalam - https://www.axis.bank.in/docs/default-source/default-
 document-library/credit-cards/mitc/most-important-terms-and-
 conditions-for-axis-bank-credit-cards-malayalam.pdf
+Axis Bank|Public
 Tamil - https://www.axis.bank.in/docs/default-source/default-
 document-library/credit-cards/mitc/most-important-terms-and-
 conditions-for-axis-bank-credit-cards-tamil.pdf
-Axis Bank|Public
 Telugu - https://www.axis.bank.in/docs/default-source/default-
 document-library/credit-cards/mitc/most-important-terms-and-
 conditions-for-axis-bank-credit-cards-telugu.pdf
@@ -2270,9 +2280,9 @@ completed application and required documents.
 • Axis Bank will never ask for card CVV, PIN, OTP or Internet
 password to offer any deals, gifts, vouchers, redemption of reward
 points, activation or cancellation of card. Kindly ignore such
+Axis Bank|Public
 requests on call/email. Confirm Axis Bank contact numbers on the
 official website before any correspondence.
-Axis Bank|Public
 • Please ensure authenticity of the website and/or portal before
 initiating any online/e-com transactions. Be aware of fake websites
 that defrauders you of your money
@@ -2286,17 +2296,15 @@ would be borne by the customer
 Axis Bank|Public
 Contact Channels
 Customer Services
-18605005555 or 18604195555 (charges applicable) or
-18001035577 (toll-free) accessible from any landline or cell
-phone in India
-For ACE Credit Card: 18604191919 (charges applicable)
-For Burgundy Private cards: 18002108888 (toll-free)
+1800 4030 or 1800 8911(both toll-free) accessible from any
+landline or cell phone in India
+For Burgundy Private cards: 1800 210 8888 (toll-free)
 For premium cards: Vistara Infinite, Reserve, Select, Atlas,
 Miles and More World Select and Infinite, please contact at:
 1800 419 0065
-+91-22-27648000 accessible from outside India.
+To call us from outside India: +91 80 6802 6802 or +91 40 4886
 E-mail ID for ACE Credit Card: service.acecard@axis.bank.in
-For LIC cards: 18004190064
+For LIC cards: 1800 419 0064
 Please visit the link to contact the bank:
 https://application.axis.bank.in/webforms/axis-support/index.aspx
 Grievance Redressal / Escalation
@@ -2312,8 +2320,8 @@ Name: Mr. Ashish Rajput
 Designation: Assistant Vice President
 Address: Axis Bank Limited, NPC1, 5th Floor, Gigaplex, Plot No
 I.T.5. MIDC. Airoli Knowledge Park, Airoli, Navi Mumbai 400708
-Contact no.: 8061865200
 Axis Bank|Public
+Contact no.: 8061865200
 Timings: 9:30 am to 5:30 pm Monday to Saturday (except second
 and fourth Saturdays and Bank Holidays).
 Email: nodal.officer@axis.bank.in

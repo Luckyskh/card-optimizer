@@ -63,7 +63,7 @@ Wondering if you’re eligible?
 Salaried
 Nationality: Indian
 Age: Minimum 21 years, Maximum 60 Years
-Net Monthly Income: > ₹12,000
+Net Monthly Income: > ₹10,000
 Self-Employed
 Nationality: Indian
 Age: Minimum 21 years, Maximum 65 years
@@ -201,13 +201,9 @@ Accelerated 5% Fuel Points on spends at IndianOil outlets, Groceries and Bill pa
 Redeem Fuel Points for Free Fuel using the complimentary IndianOil XTRAREWARDS TM Program (IXRP) membership. Redemption at participating IndianOil Petrol Outlet by converting Fuel Points into XRP (Xtra Rewards Program where 1 Fuel Point = 3XP = 96 Paise).
 Redeem Fuel Points through NetBanking towards catalogue products (where 1 FP = upto 20 paise)
 Redeem Fuel Points as CashBack on your IndianOil HDFC Bank Credit Card. (CashBack Redemption against Statement balance where 1 FP = 20 Paise)
-Cost Per Unit in ₹
-IOCL Fuel Points in ₹
-Product Catalogue
-CashBack
-Upto 0.20
-0.2
-1 Fuel Point = 3 ExtraRewards Point (XRP)
+Cost Per Unit in ₹ IOCL Fuel Points in ₹
+Product Catalogue CashBack
+Upto 0.20 0.2 1 Fuel Point = 3 ExtraRewards Point (XRP)
 1 XRP = 0.32
 1 Fuel Point = 0.96
 Click here to know more on the process to redeem Fuel Points, cashback points.
@@ -223,32 +219,15 @@ Most Important Terms and Conditions
 Click here to access all important links related to your Credit Card.
 For product specific T&C, click here
 Value Chart for the Customer
-SPENDS
-CATEGORY
-TYPICAL MONTHLY SPENDS(in Rs.)
-% Fuel Points
-Fuel Points due
-Monthly Max Capping*
-Fuel Points Earned
-A
-Petrol (IOCL Pumps)
-5%
-B
-Groceries
-5%
-C
-Utilities
-5%
-D
-Rest
-0.7%
-NA
-E
-Total (A+B+C+D)
-NA
-Annual Fuel Points Earned (E x 12):
-Cash Value of Points on Redemption (1 FP = 3 XRP = Rs. 0.96):
-FREE FUEL LITRES @ Rs . 100 PER LITRE
+SPENDS CATEGORY TYPICAL MONTHLY SPENDS(in Rs.) % Fuel Points Fuel Points due Monthly Max Capping* Fuel Points Earned
+A Petrol (IOCL Pumps) 5000 5% 250 150 150
+B Groceries 3000 5% 150 100 100
+C Utilities 3000 5% 150 100 100
+D Rest 12000 0.7% 80 NA 80
+E Total (A+B+C+D) 23000 630 NA 430
+Annual Fuel Points Earned (E x 12): 5160
+Cash Value of Points on Redemption (1 FP = 3 XRP = Rs. 0.96): 4954
+FREE FUEL LITRES @ Rs . 100 PER LITRE 50
 Monthly Max cap for Fuel Points accrued on IndianOil Outlets for the first 6 months from Card issuance is: 250 FP
 Monthly Max cap for Fuel Points accrued on IndianOil Outlets post 6 months is: 150 FP
 *1 FP = Rs. 0.96 for fuel transactions at IOCL fuel pumps

@@ -6,13 +6,11 @@ a. Joining fees
 • Joining fee for add-on Cardholder(s) is NIL for all variants
 b. Annual membership fees
 Annual membership fees are applicable on the primary and add-on credit card(s). These fees
-may vary depending on the offer under which the HSBC Credit Card has been availed of by the
 Cardholder.
 These fees, including fees for any add-on Cardholder(s), as applicable, are charged to the
 Cardholders credit card account on issuance/renewal and the same would be reflected in the
 monthly credit card statement of the month in which it is charged.
 No refund of fees will be available, if the credit card is terminated. Current charges are mentioned
-in the tariff sheet given below.
 c. Cash advance fees
 The Cardholder has access to cash, round the clock, at HSBC ATMs in India and overseas. The
 transaction fee is subject to change at the sole discretion of HSBC. Cash advance transactions
@@ -23,8 +21,7 @@ d. Service charges levied for certain transactions
 • Fees and charges, as may be applicable from time to time, are payable by the Cardholders
 for specific services provided to the Cardholder or for defaults committed by the Cardholder
 with reference to his/her card account
-• Tariff structure is subject to change from time to time at the sole discretion of HSBC. Such
-changes will be made with prospective effect giving notice of at least 30 days
+•
 • Please be advised that applicable Indirect Taxes including GST would be recovered on all
 our fees and charges and any other amount liable to tax under prevailing Indirect Tax HSBC
 Maharashtra GST No.27AAACT2786P3ZL
@@ -37,21 +34,20 @@ we are not required to prepare an invoice in terms of the provisions of the said
 the payment due date
 • Overlimit charges is applicable in the event of total outstandings exceeding the credit
 limit assigned
-Tariff sheet
 Joining Fee
 Travel One Primary Card `4,999
 Add-on-card NIL
 Annual Fee
-TravelOne Credit Card `4,999 (The annual fee including applicable GST
-will be fully reversed if total eligible spend across
-the primary and add-on cards during the relevant
-anniversary year exceeds ₹800,000)
+TravelOne Credit Card `4,999 (
+will be fully reversed if total eligi ble spend across
+the prima ry and add-on cards during the relevant
+anniversary ye ar exceeds `800,000)
 Free credit period
 TravelOne Credit Card Up to 45 days
 Please note that the free credit period is not
 valid if any balance of the previous months’
 bills are outstanding
-Finance charges on extended credit
+Finance charges* on extended credit
 TravelOne Credit Card 3.75% per month (45% per annum)
 computed from the date of transaction
 TravelOne Credit Card - Finance charges on 3.75% per month (45% per annum)
@@ -93,23 +89,57 @@ Transaction fee for cash withdrawal against NIL
 your bank account at non-HSBC ATMs in India
 Overlimit fee 2.5% of the overlimit amount or `500
 (whichever is higher) + applicable GST
-Balance transfer charges Rate of interest: 10.99% p.a. to 15.99%
-p.a. across tenors, Processing fee: 1.5%
-subject to a minimum of `200
+EMI Products Min. Amount Rate of interest Tenure Processing fee Foreclosure
+charges
+Balance `5,000 (max. 10.99% p.a. to Across 1.5% subject to 3% on the
+transfer on 95% of limit) 15.99% p.a. tenures a minimum of outstanding
+EMI Charges of 3, 6, 9, `200 principal amount,
+12,18, 24 subject to a
+months minimum of
+`250
+Cash on EMI `5,000 (max. 10.99% p.a. to Across 1% to 2.5% 3% on the
+Charges 95% of limit) 21.99% p.a. tenures subject to a outstanding
+of up to minimum of principal
+36 month `250 amount, subject
+to a minimum
+of `250
+Instant EMI `2,000 15% p.a. Across `99 3% on the
+Charges tenures outstanding
+of 3, 6, 9, principal
+12, 18, 24 amount, subject
+months to a minimum of
+`250
+Balance Above `5,000 14.49% p.a. to Across 2.5% subject to 3% on the
+Con<version>% p.a. tenures of a minimum of outstanding
+Charges 3, 6, 9, 12 `250 principal
+months amount, subject
+to a minimum of
+`250
+Loan on Phone `2,000 13.99% to 22% Across 2.5% subject to 3% on the
+(LOP) Charges p.a. tenures a minimum of outstanding
+of 3, 6, 9, `200 principal
+12, 18, 24 amount, subject
+months to a minimum of
+`250
+Please note: Non-payment of the entire total payment due on the Card by the payment due date will result
+in the levy of standard credit card interest rates on the balance outstanding. If only the minimum amount due
+(as defined above) is paid, the standard credit card interest rates will be levied on the balance outstanding.
+However, if such partial payments do not cover the amount of EMI for the month, standard finance charges
+(including late payment fee) will also be levied.
 *Or as decided by the Bank from time to time.
-Finance charges per month at the prevailing rate will also apply.
 #
+Finance charges per month at the prevailing rate will also apply.
 If a 100% interest refund EMI plan is communicated by the merchant, the interest component pertaining
 to the EMI will be charged by HSBC as applicable. However, the interest will be refunded as an upfront
 discount/cashback by the merchant to the card/wallet as communicated at the time of the purchase.
 Applicable taxes on interest charged by HSBC will be borne by the Cardholder.
-• All fee & charges / interest mentioned in the tariff sheet are final and binding, and subject
+•
 to change at Bank’s sole discretion.
 • GST levied will not be reversed on any dispute on Fee & Charges / interest.
 e. Interest free (grace) period
 The interest free credit period is 45 days TravelOne Credit Card
 This means that a customer who has a billing date of 5th of the month can spend on his Card from 6
-May to 5 June, his bill will be generated on 5 June and his Payment Due Date will be21 June (45 days
+May to 5 June, his bill will be generated on 5 June and his Payment Due Date will be 21 June (45 days
 for TravelOne Card
 This is applicable provided the credit card outstanding, as shown on monthly credit card statement, is
 settled fully within 3 days (Grace Period) of payment due date. However, the free credit period will not
@@ -187,7 +217,6 @@ c. Total balance outstanding amount = `21,916
 d. Hence, Total Amount Due on 24th December statement (a) + (b) + (c)
 Total Amount Due Premier Credit Card All other Credit Cards
 24th December statement `22,940.24 `23,200.58
-Illustration 2
 The following illustration demonstrates the method for calculating various charges when the Total
 Amount Due is paid by the payment due date. Assume that Card holder has paid all previous
 dues in full and has no outstanding in the card account. The statement date is 24th November,
@@ -218,7 +247,6 @@ a. Interest charges - NIL
 b. GST charges - NIL
 c. Total balance outstanding amount = `1,000
 d. Hence, Total Amount Due on 24th December statement (a) + (b) + (c) = `1,000
-Please Note: Tariff structure is subject to change from time to time at the sole discretion of HSBC.
 The Bank will notify you of any changes in the terms and conditions of the products with prior
 notice of 30 days.
 Please be advised that applicable Indirect Taxes including Goods and Services Tax (GST) would be
@@ -310,7 +338,6 @@ as on due date, the following payment hierarchy is applicable.
 1. Service charges*, 2. Interest/finance charges, 3. Late payment fee, 4. Annual fee,
 5. Overlimit fee, 6. Instalment handling fee, 7. Instalment processing fee,
 8. Return cheque charges, 9. Insurance premium, 10. Principal**
-Payment Appropriation logic (For non-standard pre-write off & write off cards)
 If any of the payments from Cardholders are received which is less than the Total payment due
 as on due date, the following payment hierarchy is applicable.
 1. Principal** 2. Insurance Premium, 3. Interest/finance charges, 4. Annual Fee, 5. Late Payment
@@ -381,7 +408,7 @@ Manager, Customer Care Centre, The Hongkong and Shanghai Banking Corporation Lim
 Rajalakshmi, No. 5 and 7, Cathedral Road, Chennai - 600 086
 • Or you may contact our Customer Service Executive by visiting any of our branches or you
 may contact our PhoneBanking Service Executives
-• Grievance Redressel Officer Handling Credit Card Complaints
+•
 Mr. Sudeep Behari
 The Hongkong and Shanghai Banking Corporation Limited NESCO - IT Park Bldg. 3, 9th Floor,
 Nesco Complex, Western Express Highway, Goregaon (E), Mumbai - 63
@@ -477,10 +504,8 @@ regulatory guidelines, Terms and Conditions and applicable policies of the Bank,
 a right to run periodic checks on the Credit Card usage to identify whether there is excessive
 utilization of credit limit beyond the sanctioned limit in one statement cycle, unusual or excessive
 utilization at few select merchants, possible collusion with merchant and/or usage towards non-
-personal/ business related requirements, over-use/ misuse of features/ offers/ programs towards
 accumulation of undue reward points/ cash back / other benefits amongst others. Based on the
 usage patterns, if any of these is suspected by the Bank, Bank may take restrictive action on the
-Credit Card. Such action can be with immediate effect and may include but not be limited to
 withdrawal of features/ benefits as well as complete termination of the Credit Card. If any such
 action is taken by the Bank, onus will be on customer to provide satisfactory proof of bona fide
 usage to reinstate the Credit Card and attached features/ benefits as may be deemed fit by the
@@ -492,7 +517,6 @@ card will not be considered as closed until the Cardmember has paid all such due
 card is terminated under any of the scenarios described herein, all fees and charges levied or paid
 shall be non-refundable.
 • The whole of the outstanding balance on the credit card account, together with the amount of any
-outstanding credit card transactions effected but not yet charged to the credit card account, will
 become immediately due and payable in full to HSBC on suspension/termination of the agreement
 for whatever reasons or on the insolvency or death of the Cardholder. HSBC will become entitled to
 recover the outstanding dues together with all expenses, legal fees, finance charges and interest
@@ -523,7 +547,6 @@ exercise its right to close the concerned inactive card(s), linked additional ca
 members and the dormant/inoperational credit card account by providing a 30 days’ notice
 6. LOSS/THEFT/MISUSE OF THE CARD
 If the credit card is lost/stolen, the Cardholder should report it to HSBC immediately in writing or
-by calling HSBC PhoneBanking Officers at phoneBanking number 1800 2673456 or 1800 121 2208
 or available on https://www.hsbc.bank.in/help/contact/. The Bank is merely acting as a facilitator
 in taking up the dispute through Visa to the concerning merchant. The Bank is thus not liable for
 the outcome of the investigation.
@@ -592,7 +615,7 @@ messaging both in India and overseas.
 damages, costs, sustain or incur by way of this scheme
 • All and any disputes arising from the Instant EMI facility shall be subject to the exclusive jurisdiction
 of the courts of Mumbai
-• The terms of this offer shall be in addition to and not in derogation of the terms contained in the
+•
 terms and facility for select Cardholders and nothing contained herein terms and conditions for
 card usage. The words and expressions used herein shall have the same meaning as in the terms
 and conditions for card usage
@@ -602,6 +625,5 @@ to inform that in case of any update in the documents submitted by the customer 
 establishment of business relationship/account-based relationship and thereafter, as necessary,
 customers shall submit to the HSBC the update of such documents. This shall be done within 30
 days of the update to the documents for the purpose of updating the records at HSBC’s end
-•
 TravelOne (MITC) 7/26
 Issued by The Hongkong and Shanghai Banking Corporation Limited, India. Incorporated in Hong Kong SAR with limited liability.

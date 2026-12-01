@@ -5,7 +5,7 @@ Cards
 Credit Card
 RuPay Credit Card
 ICICI Bank RuPay Credit Card
-Enjoy the convenience of UPI payments with the flexibility of paying through a Credit Card using the ICICI Bank RuPay Credit Card. Link your card to major UPI apps and pay seamlessly via merchant QR codes or in-app purchases, while earning reward points on eligible transactions. Built on India’s domestic RuPay network, this Credit Card combines everyday payment convenience with added flexibility. Apply online for an ICICI Bank RuPay Credit Card and make the most of UPI payments with your Credit Card.
+Make your everyday UPI payments more rewarding with an ICICI Bank RuPay Credit Card. Scan merchant QR codes to pay at stores and earn reward points on eligible spends. Choose from a range of RuPay Credit Cards for everyday spends or premium lifestyle benefits. Apply for an ICICI Bank RuPay Credit Card online today.
 Read Less
 Easy UPI Linking
 Easy Payment
@@ -13,7 +13,7 @@ Accepted pan-India
 Know more
 APPLY
 SAVE
-33,388 PEOPLE ARE INTERESTED
+31,089 PEOPLE ARE INTERESTED
 BEST FOR
 UPI Transactions and Savings
 Seamless UPI linking
@@ -198,18 +198,54 @@ Things you’ll need
 to apply
 Eligibility
 Documents
-An Indian citizen o<version> years of age
-A Salaried individual with a monthly income of ₹20,000
-Self-employed individual with an annual income of ₹2,40,000
+An Indian citizen aged 21 years and above
+A salaried individual with a minimum monthly income of ₹20,000
+A self-employed individual with a minimum annual income of ₹2,40,000
 proof of identity
 proof of address
 Income Proof
 No physical documents required
+APPLY NOW
+How to apply for a Credit Card
+Website
+iMobile App
+Go to the ‘Credit Cards’ section
+Browse through the available Credit Cards pages, compare features, benefits & fees and charges
+Select the Credit Card and click on the ‘Apply Now’ option
+Fill in the online Credit Card application form with your income and employment details
+Upload the required KYC and income documents
+Review the information carefully and submit your Credit Card application
+To track your ICICI Bank Credit Card Application status,
+Click here
+Log into your ICICI Bank Account on the iMobile app
+Click on 'Pre Approved Loans/Offers’
+In the ‘Loan & Card Offers’, click on Proceed
+Next, select ‘Cards’, then select the offer and click on ‘Apply Now’
+Fill in the online Credit Card application form with your personal, employment and income details
+Upload the required KYC and income documents, if prompted
+To track your ICICI Bank Credit Card Application status,
+Click here
+How to Link Your RuPay Credit Card on UPI
+ICICI Bank’s iMobile app
+Other UPI Apps
+Log into ICICI Bank’s iMobile app
+Click on the ‘UPI Payments’ tab and select ‘UPI Settings’
+Link a new account or credit card
+Select ‘RuPay Credit Card’ and choose ICICI Bank
+Verify your Card details and set your UPI PIN
+*UPI payments on Credit Cards are allowed only at merchants. Link the Card at least 1 hour after it is created.
+Use the mobile number registered with your Credit Card
+Select the option to add a RuPay Credit Card
+Enter your Card details, including the expiry date
+Complete the OTP verification and create your UPI PIN
 ICICI Bank Plus Card
 Extend benefits to your loved ones
-ICICI Bank RuPay Credit Card FAQs
+Rupay UPI Credit Card FAQs
 Does the ICICI Bank RuPay Credit Card provide discounts on movie tickets?
-Yes, the ICICI Bank RuPay Credit Card does provide discounts on movie tickets.
+Yes. ICICI Bank RuPay Credit Cards come with movie ticket offers on BookMyShow and INOX. The offers and discount depend on your Card variant:
+ICICI Bank Sapphiro RuPay Credit Card : Buy One Get One (BOGO) offer on BookMyShow for all tickets including movies and other events.
+ICICI Bank Rubyx RuPay Credit Card , ICICI Bank Coral RuPay Credit Card , ICICI Bank HPCL Super Saver RuPay Credit Card and MakeMyTrip ICICI Bank RuPay Credit Card : Movie ticket discounts on BookMyShow and INOX.
+BookMyShow offers are available twice a month on eligible spends of ₹25,000 or more in the preceding spends quarter. Discounts on BookMyShow apply on a minimum purchase of two tickets, per transaction. If you hold a dual Card, you can avail the BookMyShow offer once a month on each Card variant. Offers are available on a first-come, first-served basis and are subject to ticket availability.
 What is the benefit of using the ICICI Bank RuPay Credit Card?
 The ICICI Bank RuPay Credit Card offers:
 Reward points on UPI and card transactions
@@ -225,7 +261,7 @@ What is CVV in a Credit Card? How do I find it in my ICICI Bank RuPay Credit Car
 Flip your ICICI Bank RuPay Credit Card. The 3-digit Security Code next to the signature panel is your CVV (Card Verification Value). You can also check it by logging in to your iMobile app or Net Banking.
 What is the age limit to apply for a RuPay Credit Card?
 You must be between the age of 21 and 65 years to be eligible to apply for the RuPay Credit Card.
-How do I know the payment due date of the ICICI Bank RuPay Credit Card?
+How do I know the payment due date of the ICICI Bank UPI Rupay Credit Card?
 You can find the payment due date of your ICICI Bank RuPay Credit Card either through the monthly statement, iMobile app, Net Banking or by calling Customer Care on 1800 1080.
 How do I link the ICICI Bank RuPay Credit Card with iMobile App for UPI payments?
 Please follow the steps below to link your ICICI Bank RuPay Credit Card with iMobile App:
@@ -248,8 +284,6 @@ You can make payments using the iMobile app by following the path below: Open iM
 Payments can also be made using your UPI ID payments by entering your UPI OD at merchant apps/ websites and then approving the request on iMobile App at the path below: Log into iMobile App > UPI Payments > Payment Requests > Accept.
 Do I need to have the same mobile number linked to my UPI app as well as my RuPay Credit Card?
 Yes, the mobile number used on UPI apps should be same as the mobile number linked to your ICICI Bank RuPay Credit Card. If you have changed your mobile number, please update the same for your ICICI Bank RuPay Credit Card as well. After updating, you will need to re-register the Credit Card on the UPI app.
-What are the pre-requisites for linking the ICICI Bank RuPay Credit Card with third-party UPI payment apps, i.e. UPI apps other than iMobile App?
-ICICI Bank RuPay Credit Card expiry details need to be entered for the Card to be linked to third-party UPI apps.
 Can I make a UPI payment to any person or other Credit Card using my linked ICICI Bank RuPay Credit Card?
 No, only Person to Merchant (P2M) (e.g. payments at stores, websites etc.) are allowed from the linked Credit Card. Other types of payments are not allowed.
 Can I link my Visa/ MasterCard/ Diners Credit Card on UPI?
@@ -269,19 +303,9 @@ ICICI Bank Credit Card transactions through UPI will be available in your ICICI 
 Will I earn any reward points for UPI spends using ICICI Bank RuPay Credit Card?
 Yes, UPI spends using Credit Card will earn reward points as per the reward point structure of the respective Credit Card.
 Will I get any surcharge waiver on fuel purchases made using RuPay Credit Card via UPI mode?
-Fuel surcharge waiver will be applicable as per the respective Credit Card features. For more details about UPI transactions using the RuPay Credit Card, click here .
+Fuel surcharge waiver will be applicable as per the respective Credit Card features. For more details about UPI transactions using the RuPay Credit Card, click here <.
 How do I see my Credit Card Number online?
 To view your ICICI Bank Credit Card Number online, log into iMobile App or Net Banking and view your Credit Card details.
-How do I link my ICICI Bank RuPay Credit Card with UPI to make payments?
-You can link your ICICI Bank RuPay Credit Card with UPI using the iMobile app. Please follow the steps below:
-Log into iMobile App
-Click on the 'UPI Payments' tab
-Click on 'UPI Settings'
-Click on the button at the bottom-right side of the screen
-Select 'RuPay Credit Card'
-Select the desired bank whose Credit Card you want to link
-Verify the Card details, set the UPI PIN and you are ready to go!
-You can now use your RuPay Credit Card for UPI payments at merchant outlets which support the same.
 Which ICICI Bank Credit Cards are available on the RuPay network?
 ICICI Bank offers multiple Credit Cards on the RuPay network to suit different lifestyle and spending needs. Some of the popular ICICI Bank RuPay Credit Cards include:
 ICICI Bank Sapphiro RuPay Credit Card: Best suited for premium lifestyle benefits, lounge access and entertainment offers.
@@ -291,7 +315,8 @@ ICICI Bank HPCL Super Saver RuPay Credit Card: Ideal for individuals looking for
 ICICI Bank MakeMyTrip (MMT) RuPay Credit Card: Designed for frequent travellers seeking travel-related benefits and rewards on eligible bookings and spends.
 These Credit Cards also support UPI payments through the RuPay network, allowing you to make secure and convenient transactions directly from supported UPI apps.
 How does a RuPay Credit Card work?
-A RuPay Credit Card works like a regular Credit Card and allows cardholders to make purchases using a pre-approved credit limit. RuPay Credit Cards can also be linked to supported UPI apps for merchant QR code payments. The utilised amount must be repaid within the billing cycle to avoid applicable interest charges and additional fees.
+The ICICI Bank RuPay Credit Card works like a regular Credit Card, with the added advantage of UPI. You get a pre-approved credit limit to use at stores, online, or through UPI by scanning merchant QR codes. All your spends, including UPI payments, appear in a single monthly statement. Pay the total amount due by the due date to avoid interest charges. UPI spends earn reward points as per the reward structure of your Card variant. Fuel surcharge waivers also apply as per your Card’s features.
+The ICICI Bank RuPay Credit Card is available as the ICICI Bank Sapphiro RuPay Credit Card, ICICI Bank Rubyx RuPay Credit Card, ICICI Bank Coral RuPay Credit Card, ICICI Bank HPCL Super Saver RuPay Credit Card and MakeMyTrip ICICI Bank RuPay Credit Card
 Can a RuPay Credit Card be used internationally?
 International usage depends on the RuPay Credit Card variant and the merchant acceptance network available in the destination country. Certain ICICI Bank RuPay Credit Cards may support international transactions and online payments where RuPay acceptance is enabled. Customers can also manage international usage settings through Net Banking or iMobile app.
 Are there any mandatory requirements prior to linking ICICI Bank RuPay Credit Card on UPI App?
@@ -304,6 +329,58 @@ Are there any charges associated with RuPay Credit Cards?
 Yes, ICICI Bank RuPay Credit Cards may include charges such as joining fees, annual fees, interest charges, cash withdrawal fees and late payment charges, depending on the selected card variant and usage pattern. Customers should review the applicable schedule of charges before using the Credit Card.
 Who can issue a RuPay Credit Card?
 RuPay Credit Cards are issued by participating banks and financial institutions that support the RuPay payment network. Eligible customers can apply for ICICI Bank RuPay Credit Cards subject to the Bank’s eligibility criteria, documentation requirements and internal approval process.
+What is a RuPay UPI Credit Card?
+A RuPay UPI Credit Card is a Credit Card issued on RuPay network, India’s domestic card network, that you can link to UPI apps. Once linked, you can pay merchants through UPI using your credit limit instead of your bank balance.
+With an ICICI Bank RuPay Credit Card, you can:
+Scan merchant QR codes and pay through the ICICI Bank iMobile app or other supported UPI apps
+Pay through UPI on shopping websites and apps
+Use the Card as a regular Credit Card at stores and online
+Earn reward points on eligible spends, including UPI payments
+Enjoy variant-specific benefits such as movie offers, fuel surcharge waivers and airport lounge access
+Track all Card-related and UPI spends in a single monthly statement.
+How to Manage Your RuPay Credit Card?
+Your ICICI Bank RuPay Credit Card can be managed anytime, anywhere, through the ICICI Bank’s iMobile app or your Net Banking account. Here’s what you can do:
+View Card details: Check your Credit Card number, CVV, available credit limit and payment due date
+Access statements: View your monthly statements, including UPI transactions, on the ICICI Bank iMobile app at Credit Cards > View Statement, or on Net Banking at Cards > Credit Cards > Statement
+Set Card controls: Enable or disable online and international transactions. Online transactions must be enabled to use your Card for online purchases and online UPI payments
+Link your Card to UPI: Link your RuPay Credit Card to UPI directly on the iMobile app at ‘UPI Payments’ > ‘UPI Settings’
+Pay your bills: Pay your Credit Card bills on or before the due date
+Track rewards: Check and redeem your reward points
+Convert to EMI: Convert eligible purchases into easy EMIs
+For any assistance, you may call ICICI Bank Customer Care on 1800 1080.
+How to Make UPI Payments Using a RuPay Credit Card?
+Step 1: Link your Card on the ICICI Bank iMobile app
+Log into the app
+Click on the ‘UPI Payments’ tab
+Click on ‘UPI Settings’
+Click on the button at the bottom-right side of the screen
+Select ‘RuPay Credit Card’
+Select ICICI Bank and enter the last 6 digits of your Credit Card number
+Verify the Card details and click on ‘Confirm’
+On the iMobile app, you don’t need a separate UPI PIN. Your MPIN or login credentials are used for authentication. On third-party UPI apps, you will need to enter the Card’s expiry date and create a separate UPI PIN while linking.
+Step 2: Pay at a merchant
+Scan and pay: Open the ICICI Bank iMobile app > Scan any QR > Select ‘Pay with RuPay Credit Card’ > Enter UPI PIN > Confirm
+Online or in-app: Enter your UPI ID at the merchant’s app or website, then approve the request on the ICICI Bank iMobile app at UPI Payments > Payment Requests > Accept
+Keep in mind
+You can link your Card to UPI 1 hour after the Card is created
+The mobile number on your UPI app must match the one registered with your ICICI Bank RuPay Credit Card
+For online (non-QR) UPI payments, online transactions must be enabled on your Card
+If your Card is renewed or replaced, you’ll need to link it again on your UPI apps
+All of them support UPI payments.
+Where Are RuPay Credit Cards Accepted?
+Your ICICI Bank RuPay Credit Card is accepted pan-India at:
+Retail stores and outlets with Card machines (POS terminals)
+Online websites and shopping apps
+Merchants that accept UPI payments through QR codes, from large retail chains to neighbourhood stores.
+UPI payments from a RuPay Credit Card can be made only to merchants (Person to Merchant, or P2M). Person-to-Person transfers, cash withdrawals, payments to lending platforms, IPO applications and Mutual Fund investments are among the categories that are not allowed. You also can’t receive funds on your Credit Card through UPI. Transaction amounts are subject to the UPI limits set by the NPCI or your available credit limit, whichever is lower.
+Certain ICICI Bank RuPay Credit Card variants can also be used internationally where RuPay is accepted. You can manage international usage through the iMobile app or Net Banking.
+How to share payment links via a RuPay Credit Card on UPI?
+A RuPay Credit Card on UPI can be used only to make payments to merchants. You can’t use it to create payment links or to receive money. You can, however, use your ICICI Bank RuPay Credit Card to pay through a payment link shared by a merchant:
+Tap the payment link received from the merchant via SMS, e-mail, WhatsApp or the merchant’s website
+Choose the ICICI Bank iMobile app or other UPI apps
+Select your linked ICICI Bank RuPay Credit Card as the payment account
+Check the amount and merchant details, then authenticate with your MPIN or UPI PIN to complete the payment
+If the merchant sends you a payment request instead, approve it on the ICICI Bank iMobile app at UPI Payments > Payment Requests > Accept.
 View all FAQs
 Blogs and Videos
 Explore more blogs</p>","cardText":"", "cardLinkUrl":"/personal-banking/blogs/card/credit-card", "cardLinkTarget":"_self"}' data-cta-region="Blogs-and-Videos-Widget:Blogs" data-cta-type="tab link" data-cta-landing-page-type="Non Application" data-cta-component-info="CMS" aria-labelledby="Blogs">
@@ -327,18 +404,6 @@ READ NOW
 Explore more blogs
 Explore more blogs
 Credit Card Validity: How to Check Credit Card Expiry?
-mins Read |
-READ NOW
-What is Credit Card Appraisal, its Process, Eligibility & Benefits
-mins Read |
-READ NOW
-Difference Between Debit Card And Credit Card
-mins Read |
-READ NOW
-7 Different Types of Credit Cards in India
-mins Read |
-READ NOW
-How to Create Credit Card PIN Online?
 mins Read |
 READ NOW
 goto previous card

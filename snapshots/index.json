@@ -2,630 +2,635 @@
   "documents": {
     "amex-cardmember-agreement": {
       "sha256": "5cb25ad8e087c734358ce8c0cc08a279161d1ed864773cdac563db929512f564",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "amex-charge-mitc": {
       "sha256": "1fdefcc739b706bc6dda6c6190bf89824fcf0313e5d58f006eb2c9041d74d3b0",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "amex-in-cards-index": {
       "sha256": "1e6e0bf1233393be5a1477bca4fbe39b59dbe7c530a1ae7124f4d99de8569584",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "axis-ace-page": {
-      "sha256": "2be47b7bcd88e57cb3873c9692ef69219de23b077ddbaaec8783229416772c23",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "e487fb1d8c8a4fb01b78e5c838df7c4dea09383ca49fcf531d81af3517fa318f",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-ace-tnc": {
       "sha256": "22c818fbc9dfffb1e714cd6aea774690af16b0dac7166fed8938a2261ca35e16",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "consecutive_failures": 0
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403 (curl also failed: HTTP 403)"
     },
     "axis-airtel-page": {
-      "sha256": "5a6b8a93131c7a40fda39dcb7435653f1173f570ef508a2f48e7bacae36f4bd8",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "46f0147ce8d2bde76247b4aab8aa3fcc5f7d552297f44fd14533499e199c80e3",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-airtel-tnc": {
       "sha256": "52dfc07cc9638e5aa1e51938bbd6a0422a97257e77f85691940415b75271a25d",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "consecutive_failures": 0
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403 (curl also failed: HTTP 403)"
     },
     "axis-announcements": {
       "sha256": "042788472e27539f5b6eda849826cdee06f7bcd533ff4cb88fe9d9c1752335ec",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-10-01T09:57:32.925077Z",
       "consecutive_failures": 0
     },
     "axis-atlas-page": {
-      "sha256": "250d0f9ef53e96636044250b633185d9a9e845e78145f03bd4010180d50678c7",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-10-01T09:57:32.925077Z",
+      "sha256": "646d6f5e552d459d27776aa0c1e8b3079b62e6be16c7cac5ec86ef051c6b6d5d",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-aura-page": {
-      "sha256": "17c4fc7a79b09a133fee810cbefebb223d8cf81ee7602d37b69e69703de5d26f",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "385425e9d61e6b15bcc5f705d173942641b789450bc4abc1dcea0aec1b60b528",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-axis-horizon-page": {
-      "sha256": "98d90899061a6c1242175ee03bf8fbf10ed3155f8be20d927f2bdf2d4e8f4931",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "8f60f56a071bafe18816bc10e85bcc34332327c59d9da78c7882cc5c963b27d8",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-burgundy-fees": {
       "sha256": "04a74ca389dfa277f3617eda7ba3c81d3168688aadc2ae797ca9bf7f76f9ce4e",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-burgundy-page": {
-      "sha256": "423c7ae3110037b3a4eed988c448e01bb9435398064e51f2e169a109643d73d7",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-10-01T09:57:32.925077Z",
+      "sha256": "1e4368a018abdfbe272b580fac1e88e20f373416b8bc5ffbfac2e3801798aaaa",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-burgundy-private-fees": {
       "sha256": "3ff7ec1039c18a795b2ecc07d6f3380cc76b39d2b3f77fe2df2e3fbc9435f05d",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-09-16T08:26:23.081461Z",
       "consecutive_failures": 0
     },
     "axis-burgundy-private-page": {
-      "sha256": "6cd2be032c82b7509109219cfadad7c60e83149d8e8d04661119cb9bfdcf0150",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-10-16T08:01:26.619220Z",
+      "sha256": "1f0ac9f9c2a479e89e91a3e82a6504f2c2ebff21aa288801dbcd311a7452dd8f",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-fibe-page": {
-      "sha256": "d177b9d087c53b6a31e703e9194d8b138dcd9502ef7767a882a7494f79359f28",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "429f3670b227f89cc964020eca2d44cf2edccfc5ca2214b9ce5be7ffc48a5c0d",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-flipkart-super-elite-page": {
-      "sha256": "3c911a7ede2c62c70ed576bad40632eef3afdd47ed664bc75b18dbb7979d17b6",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "fec9222fa54e8683e6825c0f178d2072ccf6cb5fbc977b4e141bb214f8ef21f9",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-freecharge-page": {
-      "sha256": "f832e00951f7cbbdff79ce91d04994042269811fdc2faf5bcbb3a461651f8e11",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "3513b1fbbbf55f2fdcb04bc510f5ea2c8535987565a5d9b5833aeaf81fc16f04",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-freecharge-plus-page": {
-      "sha256": "ada49ade84beaea076b1c6369e9f8247caaf613a58a7dcf8003d3109911d62af",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "f3c9483ac38494226c8737ce72e70020589aa3c7a5cd6fb17b511d42f5a01428",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-google-pay-flex-page": {
-      "sha256": "66300cbd83fc7fc07db3bf43f2c03ff969f2e964bcce99e48b19475ed12a6274",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "06362216851cf626ba84fe82f2deed393f981c49d46906e74117c039baf2e72f",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-indianoil-page": {
-      "sha256": "3685bdc7b52a3e7dbb0a58228558f63a9805c86f427a5a243a7e35a30e159f1f",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "8ee9fa8713b443769ca1e8db7ac230fb31fd143c5a3d7a90f35f27be70b8837f",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-indianoil-premium-page": {
-      "sha256": "2b05835fd692136ed1f5dfe425c4ad09562834a534aa3ba3ff2c368d8e06ed0e",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "f2472af5bf1ab4a8ea00145b4c78c7e062d12bbf6de5bd36ed6d8ecda657a070",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-indigo-page": {
-      "sha256": "16f061ec7f499497e7f3e82f1d861ffda40a5a0477367a9a451e278c42d939c1",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "8f782a9cdd3402a10ad4115828c86ac7e0a79f9699472a4038a8c6a538063e19",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-indigo-premium-page": {
-      "sha256": "7302a8040eaa2e33ce6563d26a93e00533cdcfb0286fc1600c93486be6f57284",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "29b9bb2cc4e43abdc28dfcda02907deaa259e7e30bdbfd46a5bf7b9f1cf0e745",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-kwik-page": {
-      "sha256": "2f70434e40ba148c88d7194de4b7d6030f0d34e40f94c51626f6f6df323536f0",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "ea5992f922e7b58080fa7feb6551342e4578e7bba1712997f40c663e85d8d88e",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-lic-platinum-page": {
-      "sha256": "31987f163cb9796872e731e8886b7bb6c72c227d3a9c98b9cffc9d62969d593d",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "15c27586a7df2b54b4217385505e37114168c349cc58858335f930555a0c1f81",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-lic-signature-page": {
-      "sha256": "0d0a4d851f129ca2e25d26176479c1c5b4dcc7e9d13b528e8580ad42a8a6c641",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "0e61d306e22ab5df61744ea63656d2df514e09c5c2b223e182cfcf44ce774335",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-magnus-burgundy-tnc": {
       "sha256": "46e76c6e454f3d760a0d73adaf5f5969e90c3a431a95dd55db91f93523c294b4",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-magnus-page": {
-      "sha256": "924a7e7f612f575b52e9ff493f442b905406bdaf9818648091954edea403c86c",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "3956d2f71cfb7e3950e565b8bb1020624bd03dda6594516717ea96a0327e1d83",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-miles-and-more-page": {
-      "sha256": "d5b330ef320bcdb3548eff48f1a0202708115433e5a943e264b3cbb108d88f0e",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "a9dcc772a6c1609c9a0404b06b57f408cf7978dbc9e6f97442ae885ac49f5d33",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-mitc": {
-      "sha256": "adc8d9c878550d84577fff298c1e6c418909cad0d3dc8d635b1b22cb79050b06",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-10-16T08:01:26.619220Z",
+      "sha256": "371882275920e2bfa3e04c13e2c689f162e8a3ac8b8cf2a18ef94fb9170c97c4",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-my-zone-easy-page": {
-      "sha256": "aa7578390e6593db0c5e0cb1861e143c7497b74c5e9d105540edc71b7242096a",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "8d3a1f02994a090aa739fbd3270820a08b01bd6c3bf01b039d6f048740006207",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-my-zone-page": {
-      "sha256": "9fb070d712d5c54c332b7b0d1a1ec36b39efcedd3a4db47a1d317635271664b5",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "2cc7fd347f2738fb2d5d49962e3cf094f0381e78a58ac588f45ae9751c782f51",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-neo-page": {
-      "sha256": "45bdc9759d7012bf13d819ebc6f6d349a276e316fb34dbd85e993ae182139b8e",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "c882de58398be4b6c49ef0425a8685df7fb0f26b0bbc4a86e2dcc6246c3d5cb9",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-pride-platinum-page": {
-      "sha256": "48048d64be93515b2390577cc633ec2243f5a07910cc05509c15499fb4d5f5aa",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "87e3a2fcbd8d8e58360683dffc305b8dea25ff2aeb8be35b0db5a664c664acc8",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-pride-signature-page": {
-      "sha256": "23084e3718fc6715a2d6c8f9fefe6a6356ac8aedf30e5d25b29de69f58c1bbac",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "73a383f26dfc301e17250a4d5cabeb43985fd3f46f583dcb5b0c7ccce048efb5",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-privilege-easy-page": {
-      "sha256": "fc7e1ad00f1e41590b9b025d96d53571f55d54d61ab6fcfed36d1574b5e12f45",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "d591a8518addb7373bf029d8feef5105cb06021f634c7f9c68354a509e0fc156",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-privilege-with-unlimited-benefits-page": {
-      "sha256": "fa02be2f8f96f3ef6655c36005c1dc5317d19467d2fdb4aba3dd4ad1a24dba04",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "f0fb720fb9c5b742430dc5e8234e3e3af13285f640a679edc7e4a3b3d20248b3",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-reserve-page": {
       "sha256": "7643c92ccdc016bfb3989d5a46b9fd8194460e8f6fbf51876a4216206e2b555b",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-10-01T09:57:32.925077Z",
       "consecutive_failures": 0
     },
     "axis-samsung-infinite-page": {
-      "sha256": "b9b031e5ed30198bb90fc3f0c442006a97a91bd8a38acee7cafbe43ece8ed1a3",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "d32b0541070db88321cc85e1a2fc15e395e3407808dc32cd1b9fd909e02263f9",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-samsung-signature-page": {
-      "sha256": "0b1d88a60f372d1c2136a969d4ddbc04940dfaecc08da47e3b6d17f1fa6413c8",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "3b9b036e9fe01d4e49396ede2feb73a8cc854fe86ea890225263691f384571b5",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-select-page": {
-      "sha256": "b482bfbe99d21f4654a751f2eb6d0058403a6f7a0cdfd5e1bcf84c1204a0c328",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "525bd14069c3ddd044348e44bb6a0e80b6b4582de89d8eaf0e24f16d0ff7bd90",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-shoppers-stop-page": {
-      "sha256": "a6659f2134d59201502d0ecf2dff04e509a11851de487b777e1ab249324f56ff",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "e8a718875b5db5861e2076b152c1b29677dc6dbebec78d4bb8bcb71bd52f0af9",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-spicejet-voyage-black-page": {
-      "sha256": "2ee925f86e7fe9d19739794bf5c31ab99b9a987518faade2ec51c18d9d9bce68",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "d93d01d6bfda5829cd7d07f081d59f46557bd019729e708117c45f739221f55c",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-spicejet-voyage-page": {
-      "sha256": "903ab4b8b374f7dc97c21450fe6f8322f71b9b964ee60722f7ec96449e046e23",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "5c906a9ef2da707191a54bb34ef69de7970f3e258649f093b1c992eb9508a327",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-vistara-infinite-page": {
-      "sha256": "fb3f914f593c51920ddda498891410103085726007d10624e4564708390149fa",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "24a242900c1877445700d0b42904ede5dbf92cf9bd6a8529057bf96b37c25b60",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-vistara-page": {
-      "sha256": "54e40e1355144870b09a4a317c9a8647517152d944dde2ed493a0890a4cb3ad4",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "2a3260aed0ff3a6bd297c79a85600ab3ed5e85fa4a0d5f6b2dfdbf8e9c1602d9",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "axis-vistara-signature-page": {
-      "sha256": "40bceddd93059ebb0fac50ec060270d26fbf5042844eb99140cf587f1a57d589",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "cc4787e17784f3c62b7b4ff6bbf61bd2862c1e65bc7ee9484567ab4323a03361",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-diners-black": {
       "sha256": "4fb955f9c753aba7f3efde5e436163727252f55be09908745851d37f93f037ac",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-01T10:16:21.788758Z",
       "consecutive_failures": 0
     },
     "hdfc-indianoil": {
-      "sha256": "9737e8a09eb9945b406f517cccd64a0c0dabe01eea08e7b7fd051b993d0b5cc6",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-01T10:16:21.788758Z",
+      "sha256": "2498b4e093934d3f0262e0ab511cc1be5868a6df88334c7287abb8d65f73c8f2",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia": {
-      "sha256": "d308c72520ce3209feffbc645425ad4cd5b08f53f8309afa91214e4929eebefc",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-01T10:16:21.788758Z",
+      "sha256": "d65b3b0a080eb6b7431c7c7afb376c1d45c668c38213e86302c85d63e6eb565f",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-club-marriott": {
       "sha256": "54ab3daf770feebd7d85d7287f5771a4108ba1168fc26a83f19352ddd6f5985b",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-concierge": {
       "sha256": "e128c1a5277ec5b568f800e9628adeb95910b21d6554f8ebb2553ca04d0dc532",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-fees": {
       "sha256": "5222a83bdfce90afb40ffd01d1ab8e1486c0d8b926c87dacb07b01ba500f376c",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-08-16T03:52:47.516085Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-fuel": {
       "sha256": "daea3d4af2603ff45ef9b1ef85c765e9c529cccc249312258b8b8b1a68b0daea",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-golf": {
       "sha256": "63ef1d210c15806b40b9f946d46bd3bb33cddd83f1990f5076f64fed03c43397",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-insurance": {
       "sha256": "73395c3658781e8836866bf5991990b779fabedb693e6c681f62a192b19ac6c9",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-09-01T08:29:30.683406Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-lounge": {
       "sha256": "8e65fcdce28282bb8653b4bccf06cb1a069a91bc25bf573566f680a921fad0ce",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "hdfc-infinia-rewards-tnc": {
       "sha256": "500dc887ec6ca3960e8e6a2d1e8d5d689b270e04e489dc3f2612a39e2f723b97",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-millennia": {
       "sha256": "6b787efeeadb2e46183162ceb41fa247b0b6bd65b93a2261919c48844f6c4f3d",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "hdfc-mitc": {
       "sha256": "b848715ef17dc48dc9b28d70052ed3a1183bc0485fab39b8e713748b6216bd34",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-08-16T03:52:47.516085Z",
       "consecutive_failures": 0
     },
     "hdfc-mitc-english": {
-      "sha256": "25ebaae8dd264545a97652767e6a3352c8049b0bcc5e386214f1281dbc0fca84",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "45284a60082f6dd1ff4ab714fee6dbad993f1a2ce9134d1abe640cfe68a41b92",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-moneyback-plus": {
-      "sha256": "5aa6f412d37758adbe213f4a8094d446a2e599edf009a25a77b5fa02223f120f",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-10-16T08:01:26.619220Z",
+      "sha256": "292a6ac04469444287c7de0c86f9f49e892689c465d379491113a519ab85b188",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hdfc-regalia-gold": {
       "sha256": "0e5bb668a072f9add5649bf8151419b35b0dd4ac03457cb61f81673e3fce152f",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "hdfc-swiggy": {
       "sha256": "c762461357f0431adf472da0d1156aa0ee9f68b972ba064f5f13856c03e2c80b",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-10-16T08:01:26.619220Z",
       "consecutive_failures": 0
     },
     "hdfc-tata-neu": {
-      "sha256": "a868e031de0daaa65faca5ea799d68ef81a8610df5ec38373e2ded4121e9d168",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-01T10:16:21.788758Z",
+      "sha256": "f3a69f9215c2bd621cde2f40c6ef3a9d1c63dd84154ca7b7047b7c690da37ec7",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-cashback-tnc": {
-      "sha256": "2c911fe391b65e67ad6dda742e5232d114f21c953384530a5d487e6d2a37fca0",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "5b6f9dcbf29c39b773b979c44244ce2719b844e4136d7e75a98041f23b92abee",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-live-plus-page": {
-      "sha256": "bcbc44f949daf4359f74a04af75251a8b0b282ee88a50ad39f0f5956b4dba326",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "4a49dd0278aaf94fb4bbd0b97fef9d7f7f324e17aed685bb2c9e6724f695e9fa",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-mitc": {
-      "sha256": "b015901f6caa13de8307fceb2e39cd64b865e37629a07cd5eeb34a756335a5a5",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "a36649e091246399569f5eee5618e17495ea83f9fb80b29419ac6009a714d071",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-premier-page": {
       "sha256": "01bad7d3305a380f855e1f1ac265a97a7c98b9ed896468335d04504e0c81ae1d",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "hsbc-rupay-cashback-page": {
-      "sha256": "b9897371ec4a16ea1291141de765308194550d8ac905f23acccc685bfa7ad323",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "3fb99a477e30d7d045e9e77caf65c3983e3084036c967cb69ec7df97364fac68",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-rupay-platinum-page": {
-      "sha256": "d8288f5e0a91e05b37c903289aa22951e967563546f50dc0faf0ac3d9d500e56",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "78764671cfd4122dd906f7c20f3309285c474b3fa3d7dbb96e44819212a23bcd",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-smartvalue-mitc": {
       "sha256": "4586ef11821718d099f04ec41a4660b709d1593b26f240177ba68eca78be5505",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-taj-page": {
       "sha256": "b45c160ea9c779cfda6d95a93dda5d9d8a78a3bac5b93a1a16b75bd062ba80f2",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "hsbc-travelone-page": {
-      "sha256": "4bd0db06eafba3d573eedcfaf8c589e2449ed2a4c894eab2df3b4f1c6f46a0b3",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "d6e4e8b330ab3d19b15a2d6b26bcdbbc5265f40f15486cf9fc0e01911f8aa3f1",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "hsbc-visa-platinum-page": {
-      "sha256": "27d453774bd1a39b6d2103b561cf3a9f46deee52f35730545abdb830ea60ad7c",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "f2fefe33034e7c9cadca13078eed943bb4d119e8aa46592bd8bf350ac65766b3",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-amazon-pay-page": {
-      "sha256": "11bf8d9591fae4c8ac8820b532790d63cbef57043049718a539fb1ea0def6417",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "b0c19d7bddf6cb0337da6d832e84a4e763fae649c311b7c81a9765a042f9c7bd",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-amazon-pay-tnc": {
       "sha256": "7fb38b74aa17b3c6a44ed413e2308f75b8dd00004520a40db2ebc7f65142c129",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-coral-page": {
-      "sha256": "cd01894172f7f9b42b3440ce5258f796581356632fb0f8f63cff86eec38af040",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "cabaf9c36fffd6fe5fdb413ef68b95f290025c6415e8e589dc620bd4bc99147d",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-coral-rupay-page": {
-      "sha256": "1e2ec93774da869464f389da4898a192e73099ff54d790adf280d615c8543988",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "4d4935b8fae8da989ee36c88b74556b421a3d9c949e0311f1d63de750879864d",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-csk-page": {
-      "sha256": "dc84c6b063c17ea7736c1d0fc97d61b4238136f339a775e87d3e209f031d1975",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "b7c7b8ab72a1acfc980f3709e05e29615d7d68771cfb51282721cce6b249375e",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-emeralde-page": {
-      "sha256": "f5e232ab6dae349793b283f400fdde81ffe03b0230727e299f9036b8325d2210",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "faf63b447098a866ee4fbbc43f7e763f7dc3a4ec29a13806f6933dc4645365d7",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-emeralde-private-page": {
-      "sha256": "f7112ea13a4b8e57f2a310893970c4ff2b2e0fbb5e131aa9244ab43894cfbe73",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "e71ac76d6e613336f78b519a18dc1a3e1cf59fb1169e22c370fe3ac33b86ebd4",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-emirates-emeralde-page": {
       "sha256": "86625e07dd2e7357124162d317fc98265928aeb644b40a84a3f8b5e0b3dca61e",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-01T10:16:21.788758Z",
       "consecutive_failures": 0
     },
     "icici-emirates-rubyx-page": {
-      "sha256": "dfcac3f0e63f8ef7f41cc1283e29e3f27fdb8f04726af45436700a74893f5153",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "19dab499ca92a215eb7f1122cf876bc4232f5d424824f8a29b4b65027fd81429",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-expressions-page": {
-      "sha256": "c641b3e79526e53a093d1b27f1b09b16d070c1f4457d401b061a3d86b5ccd57f",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "7abb96c63671d27a455735041b76d5dbbc6e3142e29819548f1cf906dd68a61a",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-hpcl-coral-page": {
-      "sha256": "09941a6c6555d63a0e649fb49a998bd5fe4d3fb574c88f4f85104793a9128817",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "587027c57af540349774a493f6d667d5bbcb2d1b8cfb15df6287c817c722f832",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-mitc": {
       "sha256": "0ff9e6dac4a57dfa89cd654bcdd74f972172c2111d98839c0e74785ed0c8e8ea",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
-      "consecutive_failures": 0
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403 (curl also failed: curl exited 35: curl: (35) Recv failure: Connection reset by peer)"
     },
     "icici-platinum-chip-page": {
-      "sha256": "f3f32ba1b88dcc4bace641df339a9aaca51c9787b5e25499bba201e671fc9840",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "34ea30f2151993425334f24e53be5c0927302d56664ed0273b029fd188298caa",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-rubyx-page": {
-      "sha256": "0ae7d45bcbc1dbe5e34fe4b406c4d83ae63087c19f5dce6734c26c9a19bcbd20",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "1af2176531fb9c06fb0bd3606e54d4f0524cba17abea0b4cef6266d888e06eb6",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-sapphiro-page": {
-      "sha256": "3bafeb71be34a7003f54c41be80cb93254bc6864eb1eac6e5456a7d3192ca7a9",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "fd4c437b01ac28b7d47d50858039d3b038249941d0f21f48c069431681c94f38",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "icici-times-black-page": {
-      "sha256": "1a67c0d421718161ae66f68a5c9911ef740527b9446b28befd2c226093578424",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "3d8cabb5b5189483e0e7b30b55bd2381075b6959caa1a8ecfc0ec590e5da5e4e",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "idfc-card-terms": {
       "sha256": "0cf4ec5e63740f7ebc6584f4e9371c0deba4e680e6d69a43178f3583aab6fa0a",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-01T10:16:21.788758Z",
       "consecutive_failures": 0
     },
     "idfc-millennia-page": {
       "sha256": "8a21fd5b02030ae29aa00afce0293548c68fe9ff3a11e5169cd08111be5a69c4",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     },
     "idfc-mitc": {
-      "sha256": "f08ee6848232e832182f769c6b0ca0ad8fc11e988d3a5c59a850d90eef7f562f",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-01T10:16:21.788758Z",
+      "sha256": "8e80cfd43dad273a13bd9d9a710c84e7baf39c24e67ac40d995f2f6242e41419",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "idfc-notice-board": {
-      "sha256": "fd36a10296d28ba37c4b10a6b090fd361cae17153d9335711cbc0409406012be",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "bf71493eb4b8e5b140b45f450fa485b450e6c5c92109457406f8ca955051477c",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "onecard-csb-mitc": {
       "sha256": "a646cb3ebe08d903e72c421c1f92e49b0a2c0357a76d65c7f85526ce051064e8",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "onecard-csb-tnc": {
       "sha256": "43f8b04c69c65d4918b6948e1c21668f168ff969c52f28223a23cf6009b634f2",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "onecard-federal-mitc": {
-      "sha256": "3fa5eb4056bc02355f9ae43a4d04de50cbfeb9c07409e1866f4d34af8d9b9a11",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-16T10:52:05.977418Z",
+      "sha256": "c30ea6a5d100a5e4b9f934fe5acce176dcc9991ef0801ccae460bbf1f7dc7220",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "onecard-idbi-mitc": {
       "sha256": "bdd280bf5327ba72ac969b1cbbdd9fbe7e02f8f2640505424dc19cbdcbcedd29",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "onecard-sbm-mitc": {
       "sha256": "d873c289eeac664ea7ad8b598187cf74cc8b456e67964db2e8e8ce715015e0ba",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-01T10:16:21.788758Z",
       "consecutive_failures": 0
     },
     "sbi-bpcl-octane-tnc": {
       "sha256": "1e44d63c080699c91fe93c046c2108c112f4e8f5949d4fa6b1c10dbb99a07279",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "sbi-cashback-tnc": {
       "sha256": "86edfaf479cd2641d8b6af8e7b86a219aa998d89d658a69312e68ab4c965d257",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "sbi-customer-notices": {
-      "sha256": "7ea8d1038287b0528d3672eb64457fd07fd6166739727d21e187a36648efa8f6",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-01T10:16:21.788758Z",
+      "sha256": "4e5bfad3b5e69aaf6d74eabc6ff94d72629e6c0eb1647407355606081d71d302",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "sbi-mitc": {
-      "sha256": "48289d6aa7bf077e01120071e355681bd971b8b66e9515110fb4f2feb7ae6616",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
-      "last_changed_utc": "2026-11-01T10:16:21.788758Z",
+      "sha256": "5c5d7bc63c7c6ba8276b159db5fc410309638ada3864809772e7c7a9db8a0876",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
+      "last_changed_utc": "2026-12-01T20:43:23.147907Z",
       "consecutive_failures": 0
     },
     "sbi-revised-charges": {
       "sha256": "d0346d9b439dc2272f3d176a9f3b6e3137aa681fb083c52853ea09c7a27bb48b",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-01T10:16:21.788758Z",
       "consecutive_failures": 0
     },
     "sc-credit-cards-help": {
       "sha256": "5c48d2115ebef31d78d1d6c47a2296d9019a8dfcc13bb6f3f12ab30edbb4f286",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-10-16T08:01:26.619220Z",
       "consecutive_failures": 0
     },
     "sc-download-centre": {
       "sha256": "3f35c6f6098b5e37dd48b12d7b2f5f149ce5aaf95ebbc57418fe25b7ac566f8a",
-      "last_checked_utc": "2026-11-16T10:52:05.977418Z",
+      "last_checked_utc": "2026-12-01T20:43:23.147907Z",
       "last_changed_utc": "2026-11-16T10:52:05.977418Z",
       "consecutive_failures": 0
     }
